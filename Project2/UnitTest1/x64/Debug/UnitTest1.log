@@ -1,0 +1,5 @@
+﻿  pch.cpp
+  UnitTest1.cpp
+  LINK : не найден или не выполнена сборка H:\УП\1\ПР7\Project2\x64\Debug\UnitTest1.dll при последней инкрементной компоновке; выполняется полная компоновка
+     Создается библиотека H:\УП\1\ПР7\Project2\x64\Debug\UnitTest1.lib и объект H:\УП\1\ПР7\Project2\x64\Debug\UnitTest1.exp
+  UnitTest1.vcxproj -> H:\УП\1\ПР7\Project2\x64\Debug\UnitTest1.dll
